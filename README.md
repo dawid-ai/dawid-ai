@@ -68,12 +68,6 @@ I do not get to just claim I am that person. That is what building in public is 
 
 ---
 
-## Tech
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,postgres,docker,git,linux,js,ts,react,tailwind,cloudflare&theme=dark" alt="Python, FastAPI, SQLite, Postgres, Docker, Git, Linux, JS, TS, React, Tailwind, Cloudflare" />
-</div>
-
 ## Find me
 
 - **Writing:** [dawid.ai](https://dawid.ai)

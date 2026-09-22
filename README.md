@@ -49,6 +49,12 @@ A browser extension for detecting and inspecting hidden Unicode characters. It r
 
 [Code](https://github.com/dawid-ai/stegano) · [Project notes](https://dawid.ai/stegano/)
 
+### [RE:BORN 338](https://dawid-ai.github.io/rebirth-338/)
+
+A browser music workstation inspired by the original ReBirth: two acid bass lines, 808 and 909 drum machines, a sampler, a mixer and song mode. Free, runs in the browser, nothing to install. Pure nostalgia, but the WAV export works.
+
+[Play it](https://dawid-ai.github.io/rebirth-338/) · [Code](https://github.com/dawid-ai/rebirth-338)
+
 ### [Listicler](https://dawid.ai/i-built-an-ai-content-site-google-killed-it-copilot-cited-it-11-400-times-anyway/)
 
 An AI-assisted software directory that became an investigation into search visibility and AI citations. There's a... "follow-up at scale" in the making ;]
